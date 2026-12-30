@@ -1,0 +1,6 @@
+algorithm,clusters_excluding_noise,noise_points,silhouette
+K-Means (30 points),3,0,0.6670243399268199
+DBSCAN (30 points),3,0,0.6375086895434886
+K-Means (scaled dataset),3,0,0.6984886257482052
+Hierarchical (scaled dataset),3,0,0.6984886257482052
+DBSCAN (scaled dataset),3,2,0.7030958485331577
